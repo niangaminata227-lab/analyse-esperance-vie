@@ -45,4 +45,4 @@ Source : [Gapminder dataset (via plotly)](https://github.com/plotly/datasets)
 
 ## Auteure
 
-[Ton nom] — Étudiante en bioinformatique
+[Aminata Niang] — Étudiante en bioinformatique
